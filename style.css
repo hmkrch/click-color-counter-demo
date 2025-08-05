@@ -1,0 +1,59 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  display: flex;
+  width: 500px;
+  /* border: 1px solid black; */
+  justify-content: space-around;
+  align-items: center;
+  margin: 10px auto;
+}
+
+button {
+  border: none;
+  transition: all ease-in-out 0.3s;
+  cursor: pointer;
+}
+
+#red {
+  width: 100px;
+  height: 100px;
+  background-color: red;
+}
+
+#yellow {
+  width: 100px;
+  height: 100px;
+  background-color: yellow;
+}
+
+#blue {
+  width: 100px;
+  height: 100px;
+  background-color: blue;
+}
+
+#red:hover {
+  background-color: hsl(0, 100%, 45%);
+}
+
+#yellow:hover {
+  background-color: hsl(60, 100%, 45%);
+}
+
+#blue:hover {
+  background-color: hsl(240, 100%, 45 %);
+}
+
+#clearGame {
+  display: flex;
+  /* border: 1px solid black; */
+  margin: 30px auto;
+  padding: 10px 20px;
+  border-radius: 5px;
+  box-shadow: 1px 1px 2px 1px rgba(0, 0, 0, 0.4);
+}
